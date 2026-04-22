@@ -1,0 +1,20 @@
+# Java classes
+*.class
+
+# Binaries
+bin/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+
+# OS files
+desktop.ini
+Thumbs.db
+
+# Driver JARs (optional, but good to ignore if they are in the project root)
+mysql-connector-j-*.jar
+
+# Logs
+*.log
